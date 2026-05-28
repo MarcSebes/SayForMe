@@ -1,0 +1,793 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1248E3EF2D9774740033DA9E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1248E3EE2D9774740033DA9E /* WidgetKit.framework */; };
+		1248E3F12D9774740033DA9E /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1248E3F02D9774740033DA9E /* SwiftUI.framework */; };
+		1248E3FE2D9774750033DA9E /* SayForMeWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1248E3EC2D9774740033DA9E /* SayForMeWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		126E3A4E2D94CCD20000556F /* SFSymbolsPicker in Frameworks */ = {isa = PBXBuildFile; productRef = 126E3A4D2D94CCD20000556F /* SFSymbolsPicker */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1231CB112D8F470000C4842E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1231CAF82D8F46FF00C4842E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1231CAFF2D8F46FF00C4842E;
+			remoteInfo = SayForMe;
+		};
+		1231CB1B2D8F470000C4842E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1231CAF82D8F46FF00C4842E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1231CAFF2D8F46FF00C4842E;
+			remoteInfo = SayForMe;
+		};
+		1248E3FC2D9774750033DA9E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1231CAF82D8F46FF00C4842E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1248E3EB2D9774740033DA9E;
+			remoteInfo = SayForMeWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1248E3FF2D9774750033DA9E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1248E3FE2D9774750033DA9E /* SayForMeWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1231CB002D8F46FF00C4842E /* SayForMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SayForMe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1231CB102D8F470000C4842E /* SayForMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SayForMeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1231CB1A2D8F470000C4842E /* SayForMeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SayForMeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1248E3EC2D9774740033DA9E /* SayForMeWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SayForMeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1248E3EE2D9774740033DA9E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		1248E3F02D9774740033DA9E /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		1248E4052D9775310033DA9E /* SayForMeWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SayForMeWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1248E4022D9774750033DA9E /* Exceptions for "SayForMeWidget" folder in "SayForMeWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1248E3EB2D9774740033DA9E /* SayForMeWidgetExtension */;
+		};
+		1248E4072D97764D0033DA9E /* Exceptions for "SayForMe" folder in "SayForMe" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1231CAFF2D8F46FF00C4842E /* SayForMe */;
+		};
+		12EC08122D99B11C0003B7F6 /* Exceptions for "SayForMe" folder in "SayForMeWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/Models.swift,
+			);
+			target = 1248E3EB2D9774740033DA9E /* SayForMeWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1231CB022D8F46FF00C4842E /* SayForMe */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1248E4072D97764D0033DA9E /* Exceptions for "SayForMe" folder in "SayForMe" target */,
+				12EC08122D99B11C0003B7F6 /* Exceptions for "SayForMe" folder in "SayForMeWidgetExtension" target */,
+			);
+			path = SayForMe;
+			sourceTree = "<group>";
+		};
+		1231CB132D8F470000C4842E /* SayForMeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SayForMeTests;
+			sourceTree = "<group>";
+		};
+		1231CB1D2D8F470000C4842E /* SayForMeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SayForMeUITests;
+			sourceTree = "<group>";
+		};
+		1248E3F22D9774740033DA9E /* SayForMeWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1248E4022D9774750033DA9E /* Exceptions for "SayForMeWidget" folder in "SayForMeWidgetExtension" target */,
+			);
+			path = SayForMeWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1231CAFD2D8F46FF00C4842E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				126E3A4E2D94CCD20000556F /* SFSymbolsPicker in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB0D2D8F470000C4842E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB172D8F470000C4842E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1248E3E92D9774740033DA9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1248E3F12D9774740033DA9E /* SwiftUI.framework in Frameworks */,
+				1248E3EF2D9774740033DA9E /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1231CAF72D8F46FF00C4842E = {
+			isa = PBXGroup;
+			children = (
+				1248E4052D9775310033DA9E /* SayForMeWidgetExtension.entitlements */,
+				1231CB022D8F46FF00C4842E /* SayForMe */,
+				1231CB132D8F470000C4842E /* SayForMeTests */,
+				1231CB1D2D8F470000C4842E /* SayForMeUITests */,
+				1248E3F22D9774740033DA9E /* SayForMeWidget */,
+				1248E3ED2D9774740033DA9E /* Frameworks */,
+				1231CB012D8F46FF00C4842E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1231CB012D8F46FF00C4842E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1231CB002D8F46FF00C4842E /* SayForMe.app */,
+				1231CB102D8F470000C4842E /* SayForMeTests.xctest */,
+				1231CB1A2D8F470000C4842E /* SayForMeUITests.xctest */,
+				1248E3EC2D9774740033DA9E /* SayForMeWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1248E3ED2D9774740033DA9E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1248E3EE2D9774740033DA9E /* WidgetKit.framework */,
+				1248E3F02D9774740033DA9E /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1231CAFF2D8F46FF00C4842E /* SayForMe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1231CB242D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMe" */;
+			buildPhases = (
+				1231CAFC2D8F46FF00C4842E /* Sources */,
+				1231CAFD2D8F46FF00C4842E /* Frameworks */,
+				1231CAFE2D8F46FF00C4842E /* Resources */,
+				1248E3FF2D9774750033DA9E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1248E3FD2D9774750033DA9E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1231CB022D8F46FF00C4842E /* SayForMe */,
+			);
+			name = SayForMe;
+			packageProductDependencies = (
+				126E3A4D2D94CCD20000556F /* SFSymbolsPicker */,
+			);
+			productName = SayForMe;
+			productReference = 1231CB002D8F46FF00C4842E /* SayForMe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1231CB0F2D8F470000C4842E /* SayForMeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1231CB272D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMeTests" */;
+			buildPhases = (
+				1231CB0C2D8F470000C4842E /* Sources */,
+				1231CB0D2D8F470000C4842E /* Frameworks */,
+				1231CB0E2D8F470000C4842E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1231CB122D8F470000C4842E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1231CB132D8F470000C4842E /* SayForMeTests */,
+			);
+			name = SayForMeTests;
+			packageProductDependencies = (
+			);
+			productName = SayForMeTests;
+			productReference = 1231CB102D8F470000C4842E /* SayForMeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1231CB192D8F470000C4842E /* SayForMeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1231CB2A2D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMeUITests" */;
+			buildPhases = (
+				1231CB162D8F470000C4842E /* Sources */,
+				1231CB172D8F470000C4842E /* Frameworks */,
+				1231CB182D8F470000C4842E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1231CB1C2D8F470000C4842E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1231CB1D2D8F470000C4842E /* SayForMeUITests */,
+			);
+			name = SayForMeUITests;
+			packageProductDependencies = (
+			);
+			productName = SayForMeUITests;
+			productReference = 1231CB1A2D8F470000C4842E /* SayForMeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		1248E3EB2D9774740033DA9E /* SayForMeWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1248E4032D9774750033DA9E /* Build configuration list for PBXNativeTarget "SayForMeWidgetExtension" */;
+			buildPhases = (
+				1248E3E82D9774740033DA9E /* Sources */,
+				1248E3E92D9774740033DA9E /* Frameworks */,
+				1248E3EA2D9774740033DA9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1248E3F22D9774740033DA9E /* SayForMeWidget */,
+			);
+			name = SayForMeWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = SayForMeWidgetExtension;
+			productReference = 1248E3EC2D9774740033DA9E /* SayForMeWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1231CAF82D8F46FF00C4842E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					1231CAFF2D8F46FF00C4842E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					1231CB0F2D8F470000C4842E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 1231CAFF2D8F46FF00C4842E;
+					};
+					1231CB192D8F470000C4842E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 1231CAFF2D8F46FF00C4842E;
+					};
+					1248E3EB2D9774740033DA9E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 1231CAFB2D8F46FF00C4842E /* Build configuration list for PBXProject "SayForMe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1231CAF72D8F46FF00C4842E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				126E3A4C2D94CCD20000556F /* XCRemoteSwiftPackageReference "SFSymbolsPicker" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1231CB012D8F46FF00C4842E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1231CAFF2D8F46FF00C4842E /* SayForMe */,
+				1231CB0F2D8F470000C4842E /* SayForMeTests */,
+				1231CB192D8F470000C4842E /* SayForMeUITests */,
+				1248E3EB2D9774740033DA9E /* SayForMeWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1231CAFE2D8F46FF00C4842E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB0E2D8F470000C4842E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB182D8F470000C4842E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1248E3EA2D9774740033DA9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1231CAFC2D8F46FF00C4842E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB0C2D8F470000C4842E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1231CB162D8F470000C4842E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1248E3E82D9774740033DA9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1231CB122D8F470000C4842E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1231CAFF2D8F46FF00C4842E /* SayForMe */;
+			targetProxy = 1231CB112D8F470000C4842E /* PBXContainerItemProxy */;
+		};
+		1231CB1C2D8F470000C4842E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1231CAFF2D8F46FF00C4842E /* SayForMe */;
+			targetProxy = 1231CB1B2D8F470000C4842E /* PBXContainerItemProxy */;
+		};
+		1248E3FD2D9774750033DA9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1248E3EB2D9774740033DA9E /* SayForMeWidgetExtension */;
+			targetProxy = 1248E3FC2D9774750033DA9E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1231CB222D8F470000C4842E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VG9WA4M4EA;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1231CB232D8F470000C4842E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VG9WA4M4EA;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1231CB252D8F470000C4842E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SayForMe/SayForMe.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SayForMe/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SayForMe/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "We allow you to select a contact when sending messages";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1231CB262D8F470000C4842E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SayForMe/SayForMe.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SayForMe/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SayForMe/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "We allow you to select a contact when sending messages";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1231CB282D8F470000C4842E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SayForMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SayForMe";
+			};
+			name = Debug;
+		};
+		1231CB292D8F470000C4842E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SayForMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SayForMe";
+			};
+			name = Release;
+		};
+		1231CB2B2D8F470000C4842E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SayForMe;
+			};
+			name = Debug;
+		};
+		1231CB2C2D8F470000C4842E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SayForMe;
+			};
+			name = Release;
+		};
+		1248E4002D9774750033DA9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SayForMeWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SayForMeWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SayForMeWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMe.SayForMeWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1248E4012D9774750033DA9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SayForMeWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SayForMeWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SayForMeWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Dadpool.SayForMe.SayForMeWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1231CAFB2D8F46FF00C4842E /* Build configuration list for PBXProject "SayForMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1231CB222D8F470000C4842E /* Debug */,
+				1231CB232D8F470000C4842E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1231CB242D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1231CB252D8F470000C4842E /* Debug */,
+				1231CB262D8F470000C4842E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1231CB272D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1231CB282D8F470000C4842E /* Debug */,
+				1231CB292D8F470000C4842E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1231CB2A2D8F470000C4842E /* Build configuration list for PBXNativeTarget "SayForMeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1231CB2B2D8F470000C4842E /* Debug */,
+				1231CB2C2D8F470000C4842E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1248E4032D9774750033DA9E /* Build configuration list for PBXNativeTarget "SayForMeWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1248E4002D9774750033DA9E /* Debug */,
+				1248E4012D9774750033DA9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		126E3A4C2D94CCD20000556F /* XCRemoteSwiftPackageReference "SFSymbolsPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alessiorubicini/SFSymbolsPicker";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		126E3A4D2D94CCD20000556F /* SFSymbolsPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 126E3A4C2D94CCD20000556F /* XCRemoteSwiftPackageReference "SFSymbolsPicker" */;
+			productName = SFSymbolsPicker;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1231CAF82D8F46FF00C4842E /* Project object */;
+}
